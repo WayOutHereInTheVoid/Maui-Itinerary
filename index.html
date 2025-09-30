@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maui Itinerary</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f0f4f8; /* Light blue-gray background */
+        }
+        .title-font {
+            font-family: 'Playfair Display', serif;
+        }
+        .day-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .day-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+        }
+    </style>
+</head>
+<body class="antialiased text-gray-800">
+
+    <!-- Hero Section with Background Image -->
+    <div class="relative bg-cover bg-center h-80" style="background-image: url('https://images.unsplash.com/photo-1547537069-537b37a02069?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');">
+        <div class="absolute inset-0 bg-black bg-opacity-40"></div>
+        <div class="relative h-full flex flex-col justify-center items-center text-white px-4 text-center">
+            <h1 class="title-font text-5xl md:text-7xl font-bold tracking-tight">Maui ʻOhana Adventure</h1>
+            <p class="mt-4 text-lg md:text-xl max-w-2xl">An unforgettable week in paradise awaits!</p>
+        </div>
+    </div>
+
+    <!-- Main Itinerary Container -->
+    <main class="container mx-auto px-4 py-12 md:px-6 lg:px-8">
+        <div class="space-y-8 max-w-4xl mx-auto">
+
+            <!-- Wednesday, Oct 1 -->
+            <section id="day1" class="day-card bg-white rounded-2xl shadow-lg overflow-hidden">
+                <div class="p-6 md:p-8">
+                    <div class="flex items-center gap-4">
+                        <div class="bg-teal-100 text-teal-700 p-3 rounded-full">
+                            <i data-lucide="plane"></i>
+                        </div>
+                        <div>
+                            <p class="text-sm font-medium text-teal-600">WEDNESDAY, OCT 1</p>
+                            <h2 class="text-2xl font-bold text-gray-900">Arrival & Settling In</h2>
+                        </div>
+                    </div>
+                    <ul class="mt-6 space-y-4 border-l-2 border-teal-200 ml-5 pl-8">
+                        <li><strong class="font-semibold">12:30 PM:</strong> Land at OGG, aloha!</li>
+                        <li><strong class="font-semibold">Lunch & Supplies:</strong> Grab a bite at Tin Roof and stock up at Costco.</li>
+                        <li><strong class="font-semibold">4:00 PM:</strong> Check-in at Wailea Ekahi Village.</li>
+                        <li><strong class="font-semibold">5:30 PM:</strong> First magical sunset beach walk.</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- Thursday, Oct 2 -->
+            <section id="day2" class="day-card bg-white rounded-2xl shadow-lg overflow-hidden">
+                <div class="p-6 md:p-8">
+                    <div class="flex items-center gap-4">
+                        <div class="bg-yellow-100 text-yellow-700 p-3 rounded-full">
+                            <i data-lucide="sun"></i>
+                        </div>
+                        <div>
+                            <p class="text-sm font-medium text-yellow-600">THURSDAY, OCT 2</p>
+                            <h2 class="text-2xl font-bold text-gray-900">Markets & Beach Day</h2>
+                        </div>
+                    </div>
+                    <ul class="mt-6 space-y-4 border-l-2 border-yellow-200 ml-5 pl-8">
+                        <li><strong class="font-semibold">AM:</strong> Explore South Maui Gardens for the farmer's market and a food truck lunch.</li>
+                        <li><strong class="font-semibold">PM:</strong> Relax at Keawakapu or Maluaka Beach.</li>
+                        <li><strong class="font-semibold">Activities:</strong> Tide pool exploration, swimming, and building sandcastles.</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- Friday, Oct 3 -->
+            <section id="day3" class="day-card bg-white rounded-2xl shadow-lg overflow-hidden">
+                <div class="p-6 md:p-8">
+                    <div class="flex items-center gap-4">
+                        <div class="bg-green-100 text-green-700 p-3 rounded-full">
+                            <i data-lucide="mountain"></i>
+                        </div>
+                        <div>
+                            <p class="text-sm font-medium text-green-600">FRIDAY, OCT 3</p>
+                            <h2 class="text-2xl font-bold text-gray-900">Valley Vistas & Snorkeling</h2>
+                        </div>
+                    </div>
+                    <ul class="mt-6 space-y-4 border-l-2 border-green-200 ml-5 pl-8">
+                        <li><strong class="font-semibold">AM:</strong> Trip to ʻIao Valley & Maui Tropical Plantation.</li>
+                        <li><strong class="font-semibold">PM:</strong> Return to the condo for a rest break.</li>
+                        <li><strong class="font-semibold">4:00 PM:</strong> Walk to Wailea Beach for a late-afternoon snorkel session.</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- Saturday, Oct 4 -->
+            <section id="day4" class="day-card bg-white rounded-2xl shadow-lg overflow-hidden">
+                <div class="p-6 md:p-8">
+                    <div class="flex items-center gap-4">
+                        <div class="bg-indigo-100 text-indigo-700 p-3 rounded-full">
+                            <i data-lucide="git-fork"></i>
+                        </div>
+                        <div>
+                            <p class="text-sm font-medium text-indigo-600">SATURDAY, OCT 4</p>
+                            <h2 class="text-2xl font-bold text-gray-900">Road to Hana (Split Day)</h2>
+                        </div>
+                    </div>
+                    <div class="mt-6 grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="bg-indigo-50 p-4 rounded-lg">
+                            <h3 class="font-bold text-indigo-800">Team Hana Adventure</h3>
+                            <p class="text-sm text-indigo-700">Eric, Katie, Bryce</p>
+                            <p class="mt-2 text-sm">Early 6 AM departure for scenic spots and Waiʻānapanapa State Park.</p>
+                        </div>
+                        <div class="bg-gray-100 p-4 rounded-lg">
+                             <h3 class="font-bold text-gray-800">Team Wailea Relaxation</h3>
+                            <p class="text-sm text-gray-600">Mimi, Grandpa, Carter</p>
+                            <p class="mt-2 text-sm">A relaxing day of sleeping in, pool time, and exploring local beaches.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- Sunday, Oct 5 -->
+            <section id="day5" class="day-card bg-white rounded-2xl shadow-lg overflow-hidden">
+                <div class="p-6 md:p-8">
+                    <div class="flex items-center gap-4">
+                        <div class="bg-pink-100 text-pink-700 p-3 rounded-full">
+                           <i data-lucide="sparkles"></i>
+                        </div>
+                        <div>
+                            <p class="text-sm font-medium text-pink-600">SUNDAY, OCT 5</p>
+                            <h2 class="text-2xl font-bold text-gray-900">Flex Day / Choose Your Adventure</h2>
+                        </div>
+                    </div>
+                    <div class="mt-6 space-y-2">
+                        <p class="text-gray-600">A day for spontaneous fun! What will it be?</p>
+                        <div class="flex flex-wrap gap-2 pt-2">
+                           <span class="bg-pink-100 text-pink-800 text-sm font-medium px-3 py-1 rounded-full">Local Fairs?</span>
+                           <span class="bg-pink-100 text-pink-800 text-sm font-medium px-3 py-1 rounded-full">Shopping?</span>
+                           <span class="bg-pink-100 text-pink-800 text-sm font-medium px-3 py-1 rounded-full">Makawao Town?</span>
+                           <span class="bg-pink-100 text-pink-800 text-sm font-medium px-3 py-1 rounded-full">Aquarium?</span>
+                           <span class="bg-pink-100 text-pink-800 text-sm font-medium px-3 py-1 rounded-full">Beach All Day?</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- Monday, Oct 6 -->
+            <section id="day6" class="day-card bg-white rounded-2xl shadow-lg overflow-hidden">
+                <div class="p-6 md:p-8">
+                    <div class="flex items-center gap-4">
+                        <div class="bg-sky-100 text-sky-700 p-3 rounded-full">
+                            <i data-lucide="wind"></i>
+                        </div>
+                        <div>
+                            <p class="text-sm font-medium text-sky-600">MONDAY, OCT 6</p>
+                            <h2 class="text-2xl font-bold text-gray-900">Parasailing & Blowhole</h2>
+                        </div>
+                    </div>
+                     <ul class="mt-6 space-y-4 border-l-2 border-sky-200 ml-5 pl-8">
+                        <li><strong class="font-semibold">AM:</strong> Drive to Kaʻanapali for UFO Parasailing.</li>
+                        <li><strong class="font-semibold">PM:</strong> Scenic North Coast drive to Honolua Bay Lookout & Nākālele Blowhole.</li>
+                        <li><strong class="font-semibold">Decision Point:</strong> Snorkel at Black Rock, explore more, or head back to relax.</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- Tuesday, Oct 7 -->
+            <section id="day7" class="day-card bg-white rounded-2xl shadow-lg overflow-hidden">
+                <div class="p-6 md:p-8">
+                    <div class="flex items-center gap-4">
+                        <div class="bg-orange-100 text-orange-700 p-3 rounded-full">
+                           <i data-lucide="send"></i>
+                        </div>
+                        <div>
+                            <p class="text-sm font-medium text-orange-600">TUESDAY, OCT 7</p>
+                            <h2 class="text-2xl font-bold text-gray-900">Departure Day</h2>
+                        </div>
+                    </div>
+                     <ul class="mt-6 space-y-4 border-l-2 border-orange-200 ml-5 pl-8">
+                        <li><strong class="font-semibold">11:00 AM:</strong> Check out of condo.</li>
+                        <li><strong class="font-semibold">11:30 AM:</strong> Farewell lunch at the famous Mama’s Fish House.</li>
+                        <li><strong class="font-semibold">Afternoon:</strong> Last-minute exploring in Paʻia, Upcountry, or the Aquarium.</li>
+                        <li><strong class="font-semibold">Evening:</strong> A hui hou! (Until we meet again)</li>
+                    </ul>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <footer class="text-center py-8">
+        <p class="text-gray-500">Have an amazing trip!</p>
+    </footer>
+    
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
